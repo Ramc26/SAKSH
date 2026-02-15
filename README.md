@@ -1,4 +1,13 @@
-# 👁️ Saksh (Sahasraksh) v1.0.0
+<p align="center">
+  <img
+    src="https://i.ibb.co/p6Y7MVTq/saksh-logo.png"
+    alt="saksh-logo"
+    width="256"
+    height="256"
+  />
+</p>
+
+# Saksh (Sahasraksh) v1.0.0
 
 > **"The All-Seeing Observer for your AI Agents."**
 
@@ -6,7 +15,7 @@
 
 Think of it as a **Sidecar** for your agents. whether you're running a swarm of **CrewAI** workers, a complex **LangGraph** state machine, or raw LLM chains, Saksh sits quietly in the background, monitoring health, latency, and vitality without ever blocking your main event loop.
 
-![Saksh Dashboard](./saksh/dashboard/static/image.png)
+![Saksh Dashboard](https://i.ibb.co/HpMyq78x/Screenshot-2026-02-15-at-11-14-27-AM.png)
 
 
 ## ⚡ Why Saksh?
